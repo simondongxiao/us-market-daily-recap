@@ -920,7 +920,17 @@
       "word_url": "https://github.com/simondongxiao/us-market-daily-recap/blob/main/reports/us_market_recap_2026-12-08_BJT_us_2026-12-07_final.docx",
       "run_url": "https://github.com/simondongxiao/us-market-daily-recap/actions/runs/48006994705",
       "sent_at_utc": "2026-12-08T07:06:21.030447+00:00"
+    },
+    {
+      "status": "sent",
+      "report_date_bjt": "2026-12-09",
+      "us_trade_date": "2026-12-08",
+      "content_version": "docx_sha:e0d2b3edf14478d2449a51b393655f6ab2cda601793ad63516448d3ee2d730b7|html_sha:4c6bd8fb42116d90c900e1565213000b2ae7beea21b8602dc14d27e81678d472",
+      "html_url": "https://simondongxiao.github.io/us-market-daily-recap/reports/us_market_recap_2026-12-09_BJT_us_2026-12-08_reviewed_final.html",
+      "word_url": "https://github.com/simondongxiao/us-market-daily-recap/blob/main/reports/us_market_recap_2026-12-09_BJT_us_2026-12-08_reviewed_final.docx",
+      "run_url": "",
+      "sent_at_utc": "2026-12-09T00:29:31.199334+00:00"
     }
   ],
-  "updated_at_utc": "2026-12-08T07:06:21.030447+00:00"
+  "updated_at_utc": "2026-12-09T00:29:31.199334+00:00"
 }
