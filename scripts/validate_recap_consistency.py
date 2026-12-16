@@ -23,9 +23,9 @@ REQUIRED_HEADINGS = [
     "1. Executive Tape Snapshot",
     "2. Rotation & Leadership Dashboard",
     "4. Factor, Microstructure & HF Positioning",
-    "6. Technology Sector Scan",
-    "10. Index Inclusion & Option Risk",
-    "15. Sources",
+    "6. Technology, TMT & AI Chain",
+    "10. 指数纳入与被动资金观察",
+    "15. 数据质量、来源与限制",
 ]
 REQUIRED_DATA_FILES = [
     "quotes.json",
